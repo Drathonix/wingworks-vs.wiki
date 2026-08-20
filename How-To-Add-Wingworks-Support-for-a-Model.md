@@ -1,6 +1,8 @@
 For this tutorial I will be using [Featherborn](https://mods.vintagestory.at/featherborn)'s avian player model. Download the 
 most recent mod version if you wish to follow along. If you do not already have a zip modification program installed I recommend you get one. I am using 7zip for windows.
 
+This tutorial requires at minimum Wingworks 1.1.5.
+
 # Adding Wingworks Flight Support
 Every mod which implements a custom player model lib (PML) player model works relatively the same way. All important files can be located in the mod's assets directory, in featherborn's case this is "assets/featherborn" and this is what it looks like:
 <img width="567" height="270" alt="image" src="https://github.com/user-attachments/assets/40f83200-20f0-4df3-a527-58c7b1b42177" />
