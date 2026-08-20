@@ -47,3 +47,10 @@ In this example we will just modify the json file directly. There are some downs
 
 Anyways this file must be saved in our mod's assets/<modid>/patches directory in this case I'm calling it "avian-player-patch.json"
 
+## Testing
+
+I'm going to assume you used option 2, but if you didn't don't worry both options have the same result! This is the mod file I created for the tutorial:
+[avianwingworks-1.0.0.zip](https://github.com/user-attachments/files/31243857/avianwingworks-1.0.0.zip)
+After adding it to the mods folder this is what the character creation screen looks like:
+<img width="755" height="579" alt="image" src="https://github.com/user-attachments/assets/d547e528-434c-487a-824b-84d0df032e45" />
+As you can see, if the "Flyer" trait appears its working!
