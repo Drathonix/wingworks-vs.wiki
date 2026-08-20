@@ -54,3 +54,5 @@ I'm going to assume you used option 2, but if you didn't don't worry both option
 After adding it to the mods folder this is what the character creation screen looks like:
 <img width="755" height="579" alt="image" src="https://github.com/user-attachments/assets/d547e528-434c-487a-824b-84d0df032e45" />
 As you can see, if the "Flyer" trait appears its working!
+
+Unfortunately, the Featherborn mod lacks support for gliding and flying animations so your character will just fly without them. I'll make an animation patching tutorial in the future but be warned that if you have not created animations for vintage story this may be difficult for you.
