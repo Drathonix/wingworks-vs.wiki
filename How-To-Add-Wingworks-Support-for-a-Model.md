@@ -25,7 +25,9 @@ In this example we will just modify the json file directly. There are some downs
 1. Extract the mod zip if you have not done so already.
 2. Locate the model JSON file you wish to modify, "avian-player.json" in this case.
 3. Add the trait. In this case we must also add an "ExtraTraits" array like so: (make sure not to forget commas!)
+
 <img width="535" height="398" alt="image" src="https://github.com/user-attachments/assets/9eec3334-ecbd-400e-b413-c4b79ce8b707" />
+
 4. Save the file.
 5. Rezip the mod using your zip program. This new file should be Wingworks compatible.
 
