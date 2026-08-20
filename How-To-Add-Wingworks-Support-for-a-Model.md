@@ -9,6 +9,7 @@ Every mod which implements a custom player model lib (PML) player model works re
 
 Models store information in multiple places but the two most important locations are the "shapes" and "config" directories. Let's start with the config directory since this is where the player model types are declared.
 <img width="523" height="64" alt="image" src="https://github.com/user-attachments/assets/be2077d0-edf3-4e73-a7c3-92a50a2df77e" />
+
 The location we want to look into is the "customplayermodels" directory but you should be aware that "model-replacements-byshape.json" handles changing clothing and armor models depending on the player's current model, you likely won't need this for wingworks but it is good to know. Opening up the "customplayermodels" directory we see this:
 
 <img width="304" height="114" alt="image" src="https://github.com/user-attachments/assets/66321dcb-3066-4c6e-85c7-1529030d115e" />
